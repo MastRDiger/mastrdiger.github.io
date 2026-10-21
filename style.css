@@ -60,6 +60,16 @@ body {
 /* ---------- header ---------- */
 .top { display: flex; align-items: center; justify-content: space-between; }
 .brand { font-weight: 700; font-size: 20px; letter-spacing: -0.02em; }
+.top-right { display: flex; align-items: center; gap: 10px; }
+.yt-link {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px 6px 10px; border-radius: 999px;
+  background: var(--card); border: 1px solid var(--card-border);
+  color: var(--fg); font-size: 14px; font-weight: 500; text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.yt-link:hover { border-color: #ff0033; transform: translateY(-1px); }
+.yt-link svg { width: 22px; height: 16px; flex: none; }
 
 .status {
   display: inline-flex; align-items: center; gap: 8px;
