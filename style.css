@@ -58,9 +58,9 @@ body {
 }
 
 /* ---------- header ---------- */
-.top { display: flex; align-items: center; justify-content: space-between; }
+.top { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 .brand { font-weight: 700; font-size: 20px; letter-spacing: -0.02em; }
-.top-right { display: flex; align-items: center; gap: 10px; }
+.top-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
 .yt-link {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 6px 14px 6px 10px; border-radius: 999px;
@@ -70,6 +70,8 @@ body {
 }
 .yt-link:hover { border-color: #ff0033; transform: translateY(-1px); }
 .yt-link svg { width: 22px; height: 16px; flex: none; }
+.models-link:hover { border-color: #fa6831; }
+.models-link svg { width: 18px; height: 18px; }
 
 .status {
   display: inline-flex; align-items: center; gap: 8px;
@@ -92,6 +94,24 @@ h1 {
   letter-spacing: -0.04em; font-weight: 700;
 }
 .lede { margin: 16px 0 0; max-width: 32em; font-size: 18px; color: var(--muted); line-height: 1.5; }
+
+/* big Printables call-to-action */
+.models-cta {
+  display: flex; align-items: center; gap: 18px;
+  margin: 28px 0 0; padding: 20px 24px; border-radius: 20px;
+  background: linear-gradient(135deg, rgba(250, 104, 49, 0.2), rgba(250, 104, 49, 0.05));
+  border: 1px solid rgba(250, 104, 49, 0.55);
+  box-shadow: 0 0 32px rgba(250, 104, 49, 0.15);
+  color: var(--fg); text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+.models-cta:hover { transform: translateY(-2px); border-color: #fa6831; box-shadow: 0 0 44px rgba(250, 104, 49, 0.3); }
+.models-cta-logo { width: 52px; height: 52px; flex: none; }
+.models-cta-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.models-cta-title { font-size: clamp(22px, 4vw, 30px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.models-cta-sub { font-size: 15px; color: var(--muted); }
+.models-cta-arrow { margin-left: auto; font-size: 28px; color: #fa6831; transition: transform 0.2s; }
+.models-cta:hover .models-cta-arrow { transform: translateX(4px); }
 
 .my-badge {
   display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap;
@@ -430,6 +450,8 @@ body.arcade-open .admin { display: none; }
   .stat { padding: 18px 20px; display: flex; align-items: baseline; justify-content: space-between; }
   .stat-label { margin-top: 0; }
   .lede { font-size: 16px; }
+  .models-cta { gap: 14px; padding: 16px 18px; }
+  .models-cta-logo { width: 40px; height: 40px; }
   .admin { left: 16px; }
   .cabinets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .arcade-menu { grid-template-columns: 1fr; }
